@@ -2,10 +2,10 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FastLink Alternative v2</title>
+<title>FastLink Alternative v2 — ZasWin Edition</title>
 <style>
 :root{color-scheme:dark;--bg:#090f1e;--panel:#121b2e;--line:#283754;--text:#edf4ff;--muted:#9eacc6;--cyan:#67e8f9;--violet:#a5b4fc}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:20px;background:radial-gradient(ellipse at 50% 0,#1b2b4b 0,#090f1e 60%);font:15px/1.5 system-ui,Segoe UI,Roboto,sans-serif;color:var(--text)}main{max-width:820px;margin:auto}.brand{display:flex;align-items:center;gap:12px;margin:18px 0 24px}.logo{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(135deg,var(--cyan),var(--violet));color:#08111e;font-weight:900;font-size:24px}.brand h1{margin:0;font-size:22px}.brand p{margin:2px 0;color:var(--muted);font-size:13px}.card{padding:24px;border:1px solid var(--line);border-radius:20px;background:rgba(18,27,46,.94);box-shadow:0 24px 70px #0004}.tag{color:var(--cyan);font-size:11px;font-weight:900;letter-spacing:.15em;text-transform:uppercase}h2{font-size:26px;margin:6px 0 8px}p{color:var(--muted);margin-top:0}.field{margin:18px 0}label{display:block;margin-bottom:8px;font-size:13px;font-weight:750}input{width:100%;padding:14px;border:1px solid var(--line);border-radius:12px;background:#0a1222;color:var(--text);font-size:15px;outline:none}input:focus{border-color:var(--cyan)}.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{padding:12px 16px;border:0;border-radius:12px;font-weight:850;cursor:pointer}.primary{background:linear-gradient(135deg,var(--cyan),var(--violet));color:#08111e}.secondary{background:#202d47;color:var(--text);border:1px solid var(--line)}.status{margin:13px 0;font-size:13px}.ok{color:#86efac}.err{color:#fda4af}.result{display:none;margin-top:16px;padding:16px;background:#0b2028;border:1px solid #24515b;border-radius:13px}.result a{color:var(--cyan);overflow-wrap:anywhere}.chips{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}.chip{font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:999px;color:#cbd8f1;background:#10192b}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.tile{border:1px solid var(--line);border-radius:13px;background:#0e1729;padding:13px}.tile b{display:block;font-size:13px}.tile span{display:block;color:var(--muted);font-size:12px;margin-top:4px}.note{font-size:12px;margin-top:16px}.footer{text-align:center;color:#73829d;font-size:12px;margin:18px}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:20px;background:radial-gradient(ellipse at 50% 0,#1b2b4b 0,#090f1e 60%);font:15px/1.5 system-ui,Segoe UI,Roboto,sans-serif;color:var(--text)}main{max-width:820px;margin:auto}.brand{display:flex;align-items:center;gap:12px;margin:18px 0 24px}.logo{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(135deg,var(--cyan),var(--violet));color:#08111e;font-weight:900;font-size:24px}.brand h1{margin:0;font-size:22px}.brand p{margin:2px 0;color:var(--muted);font-size:13px}.card{padding:24px;border:1px solid var(--line);border-radius:20px;background:rgba(18,27,46,.94);box-shadow:0 24px 70px #0004;margin-bottom:18px}.tag{color:var(--cyan);font-size:11px;font-weight:900;letter-spacing:.15em;text-transform:uppercase}h2{font-size:26px;margin:6px 0 8px}p{color:var(--muted);margin-top:0}.field{margin:18px 0}label{display:block;margin-bottom:8px;font-size:13px;font-weight:750}input{width:100%;padding:14px;border:1px solid var(--line);border-radius:12px;background:#0a1222;color:var(--text);font-size:15px;outline:none}input:focus{border-color:var(--cyan)}.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{padding:12px 16px;border:0;border-radius:12px;font-weight:850;cursor:pointer}.primary{background:linear-gradient(135deg,var(--cyan),var(--violet));color:#08111e}.secondary{background:#202d47;color:var(--text);border:1px solid var(--line)}.status{margin:13px 0;font-size:13px}.ok{color:#86efac}.err{color:#fda4af}.result{display:none;margin-top:16px;padding:16px;background:#0b2028;border:1px solid #24515b;border-radius:13px}.result a{color:var(--cyan);overflow-wrap:anywhere}.chips{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}.chip{font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:999px;color:#cbd8f1;background:#10192b}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.tile{border:1px solid var(--line);border-radius:13px;background:#0e1729;padding:13px}.tile b{display:block;font-size:13px}.tile span{display:block;color:var(--muted);font-size:12px;margin-top:4px}.note{font-size:12px;margin-top:16px}.footer{text-align:center;color:#73829d;font-size:12px;margin:18px}
 @media(max-width:580px){body{padding:14px}.card{padding:18px}h2{font-size:22px}.grid{grid-template-columns:1fr 1fr}}
 </style>
 </head>
@@ -20,8 +20,23 @@
 <div id="status" class="status" aria-live="polite"></div>
 <div id="result" class="result"><b>Link redirect siap</b><p id="kind" style="margin:7px 0"></p><a id="out" href="#" target="_blank" rel="noopener noreferrer"></a><div class="actions" style="margin-top:12px"><button id="copy" class="btn primary">Salin link</button><button id="open" class="btn secondary">Tes redirect</button></div></div>
 <div class="grid"><div class="tile"><b>🌐 Multi URL</b><span>Menerima URL HTTP/HTTPS dari berbagai domain.</span></div><div class="tile"><b>🛡️ Basic domain filter</b><span>Menolak beberapa pola domain berisiko yang umum.</span></div><div class="tile"><b>📲 Responsive</b><span>Ringan untuk browser HP dan desktop.</span></div></div>
-<p class="note">Prototype browser-side. Agar link hasil bisa dibagikan dan dibuka oleh pengguna lain, deploy file ini ke hosting HTTPS. Redirect tidak melewati timer/key/CAPTCHA, login, atau kontrol akses milik layanan pihak ketiga. Filter domain sederhana tidak menjamin situs aman.</p>
-</section><div class="footer">FastLink Alternative v2 • Prototype</div></main>
+<p class="note">Prototype browser-side. Redirect tidak melewati timer/key/CAPTCHA, login, atau kontrol akses milik layanan pihak ketiga. Filter domain sederhana tidak menjamin situs aman.</p>
+</section>
+
+<section class="card" id="aiAnalyzer">
+  <div class="tag">Cloudflare Worker API</div>
+  <h2>🧠 FastLink AI Analyzer</h2>
+  <p>Analisis informasi dasar URL melalui Worker FastLink. Fitur ini tidak melewati timer, CAPTCHA, key, login, atau proteksi akses.</p>
+  <div class="field">
+    <label for="aiUrl">URL untuk dianalisis</label>
+    <input id="aiUrl" type="url" placeholder="https://contoh.com/link" autocomplete="url">
+  </div>
+  <button id="aiAnalyze" class="btn primary" style="width:100%">⚡ Analyze URL</button>
+  <div id="aiStatus" class="status" aria-live="polite"></div>
+  <pre id="aiResult" style="display:none;white-space:pre-wrap;overflow-wrap:anywhere;margin-top:15px;padding:14px;border:1px solid var(--line);border-radius:12px;background:#0a1222;color:var(--text)"></pre>
+</section>
+
+<div class="footer">FastLink Alternative v2 • ZasWin Edition • Prototype</div></main>
 <script>
 (() => {
  const $=id=>document.getElementById(id), params=new URLSearchParams(location.search), go=params.get('go');
@@ -36,4 +51,63 @@
  $('open').addEventListener('click',()=>window.open($('out').href,'_blank','noopener'));
  $('clear').addEventListener('click',()=>{$('url').value='';$('result').style.display='none';$('status').textContent='';$('status').className='status';});
 })();
-</script></body></html>
+</script>
+<script>
+(() => {
+  const API = "https://fastlink-ai-zaswin.yanusfrime.workers.dev";
+  const input = document.getElementById("aiUrl");
+  const button = document.getElementById("aiAnalyze");
+  const status = document.getElementById("aiStatus");
+  const result = document.getElementById("aiResult");
+
+  button.addEventListener("click", async () => {
+    const url = input.value.trim();
+    result.style.display = "none";
+    status.className = "status";
+    if (!url) {
+      status.className = "status err";
+      status.textContent = "Masukkan URL terlebih dahulu.";
+      return;
+    }
+
+    let parsed;
+    try {
+      parsed = new URL(url);
+      if (!["http:", "https:"].includes(parsed.protocol)) {
+        throw new Error("URL harus memakai HTTP atau HTTPS.");
+      }
+    } catch (error) {
+      status.className = "status err";
+      status.textContent = error.message || "URL tidak valid.";
+      return;
+    }
+
+    button.disabled = true;
+    button.textContent = "⏳ Sedang menganalisis...";
+    status.textContent = "Menghubungi Worker...";
+    try {
+      const response = await fetch(API + "/analyze", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ url })
+      });
+      const data = await response.json();
+      if (!response.ok) {
+        throw new Error(data.error || "Worker mengembalikan respons error.");
+      }
+      result.textContent = JSON.stringify(data, null, 2);
+      result.style.display = "block";
+      status.className = "status ok";
+      status.textContent = "Analisis selesai.";
+    } catch (error) {
+      status.className = "status err";
+      status.textContent = "API tidak terhubung atau respons gagal. Pastikan Worker aktif dan endpoint /analyze tersedia.";
+    } finally {
+      button.disabled = false;
+      button.textContent = "⚡ Analyze URL";
+    }
+  });
+})();
+</script>
+</body>
+</html>
